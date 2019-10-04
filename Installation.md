@@ -1,0 +1,22 @@
+There are several ways to install the plugin, each one more difficult than the previous one.
+
+# Conflicting Software
+To ensure that you will not run into problems, make sure to disable or remove the following software before attempting an install.
+
+## Windows:
+* Norton Antivirus: Known to cause problems with .exe and .zip installs by randomly removing or replacing files.
+* Avira: Known to cause problems with .exe installs by randomly deleting files that were just installed.
+* Avast: See Avira.
+
+# Windows: Using the Installer
+OBS FFmpeg Encoder(s) ships with an .exe installer that will automatically search for an installed OBS Studio (not a portable OBS Studio) and will install the plugin correctly there. Launch OBS Studio and you should now find the new encoders available in Output Mode Advanced.
+
+# Windows: Using the Zip and 7Z Archives
+These archives have their content structure exactly identical to the one required by a Windows OBS Studio installation. Extract them to the place you installed OBS Studio to (usually C:\Program Files (x86)\obs-studio) and then launch OBS Studio. You should now find the new encoders available in Output Mode Advanced.
+
+# Building together with OBS Studio
+1. Follow the OBS Studio compiling guide for Windows.
+2. Clone obs-ffmpeg-encoder to <obs source code>/plugins/obs-ffmpeg-encoder (should have a CMakeLists.txt at <obs source code>/plugin/obs-ffmpeg-encoder/CMakeLists.txt).
+3. Add `add_subdirectory(obs-ffmpeg-encoder)` to <obs source code>/plugins/CMakeLists.txt
+4. Build OBS Studio.
+
